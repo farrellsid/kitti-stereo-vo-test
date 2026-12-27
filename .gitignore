@@ -1,0 +1,11 @@
+# data: KITTI frames live on E: via the data/ junction; MANIFEST.json pins them
+data/
+# run outputs (results/experiments.csv and results/*.md ARE committed)
+results/runs/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# local-only
+.cache/

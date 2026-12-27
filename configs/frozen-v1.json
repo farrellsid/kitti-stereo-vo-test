@@ -1,0 +1,46 @@
+{
+  "config": {
+    "bucket_grid": [
+      6,
+      16
+    ],
+    "detect_block_size": 3,
+    "detect_min_dist_frac": 0.008,
+    "detect_quality": 0.01,
+    "fallback": "constant_velocity",
+    "fb_tol_frac": 0.0008,
+    "front_end": "classical",
+    "k_r_fit": {
+      "a": 113.035286,
+      "b": 764.331425,
+      "b_mad": 20077.693687
+    },
+    "k_t_fit": {
+      "a": 1567.686633,
+      "b": 5901.693988,
+      "b_mad": 175864.130624
+    },
+    "lk_eps": 0.01,
+    "lk_iters": 30,
+    "lk_levels": 4,
+    "lk_min_eig": 0.0001,
+    "lk_win_frac": 0.017,
+    "max_depth_m": 60.0,
+    "max_per_bucket": 12,
+    "min_depth_m": 4.0,
+    "n_min_inliers": 30,
+    "nees_window": 10,
+    "noise_estimator": "q90",
+    "ransac_confidence": 0.999,
+    "ransac_iters": 200,
+    "ransac_thresh_frac": 0.0012,
+    "refine_lm": true,
+    "sigma_d": 1.2565,
+    "sigma_d_mad": 0.066418,
+    "sigma_px": 0.0566,
+    "sigma_px_mad": 0.013272,
+    "stereo_row_tol_frac": 0.0053,
+    "subpix_win_px": 5
+  },
+  "hash": "d336a568d30431a2c3ed372d5fbe298fa32eead4f2156f0169cc03d1b71bd6f6"
+}

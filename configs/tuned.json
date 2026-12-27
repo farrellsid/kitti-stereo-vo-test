@@ -1,0 +1,31 @@
+{
+  "bucket_grid": [
+    6,
+    16
+  ],
+  "detect_block_size": 3,
+  "detect_min_dist_frac": 0.008,
+  "detect_quality": 0.01,
+  "fallback": "constant_velocity",
+  "fb_tol_frac": 0.0008,
+  "front_end": "classical",
+  "k_t_fit": "tuning_median",
+  "lk_eps": 0.01,
+  "lk_iters": 30,
+  "lk_levels": 4,
+  "lk_min_eig": 0.0001,
+  "lk_win_frac": 0.017,
+  "max_depth_m": 60.0,
+  "max_per_bucket": 12,
+  "min_depth_m": 4.0,
+  "n_min_inliers": 30,
+  "nees_window": 10,
+  "ransac_confidence": 0.999,
+  "ransac_iters": 200,
+  "ransac_thresh_frac": 0.0012,
+  "refine_lm": true,
+  "sigma_d": null,
+  "sigma_px": null,
+  "stereo_row_tol_frac": 0.0053,
+  "subpix_win_px": 5
+}

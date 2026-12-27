@@ -1,0 +1,13 @@
+KITTI-derived assets (docs/assets/**)
+
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0)
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Source dataset: KITTI Odometry Benchmark.
+Attribution: A. Geiger, P. Lenz, R. Urtasun, "Are we ready for Autonomous Driving? The KITTI
+Vision Benchmark Suite", CVPR 2012.
+
+These thumbnails are downscaled and annotated (inlier dots in green, rejected tracks in red);
+the trajectories drawn on this page are plotted from KITTI ground-truth poses and from this
+estimator's own output, both adaptations of KITTI data. Released under CC BY-NC-SA 3.0; the
+full KITTI dataset is not included in this repository.

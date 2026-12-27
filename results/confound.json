@@ -1,0 +1,46 @@
+{
+  "config_hash": "d336a568d30431a2c3ed372d5fbe298fa32eead4f2156f0169cc03d1b71bd6f6",
+  "k_t": {
+    "a": 1567.686633337962,
+    "a2": 68847.5995854857,
+    "b": 5901.693987671503,
+    "b2": 283.0860359329961
+  },
+  "per_sequence": {
+    "00": {
+      "fallback_frames": 0,
+      "n_windows": 149,
+      "s_px_median": 0.36668657372821134,
+      "steps_with_covariance": 1499
+    },
+    "03": {
+      "fallback_frames": 0,
+      "n_windows": 80,
+      "s_px_median": 0.35048577635304345,
+      "steps_with_covariance": 800
+    },
+    "06": {
+      "fallback_frames": 0,
+      "n_windows": 110,
+      "s_px_median": 0.4185608088298295,
+      "steps_with_covariance": 1100
+    }
+  },
+  "reproduces": {
+    "a": "r270",
+    "b": "r277"
+  },
+  "residual_scale_px": {
+    "median": 0.3781847576610926,
+    "n_steps": 3399,
+    "q90": 0.44472417546934345
+  },
+  "run_ids": {
+    "a": "r1004",
+    "a2": "r1006",
+    "b": "r1005",
+    "b2": "r1007"
+  },
+  "sigma_px_frozen": 0.0566,
+  "tag": "posthoc-tuning"
+}

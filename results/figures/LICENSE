@@ -1,0 +1,26 @@
+Figures in this folder (results/figures/) are derived from the KITTI Vision Benchmark Suite
+odometry dataset:
+
+    A. Geiger, P. Lenz, R. Urtasun, "Are we ready for Autonomous Driving? The KITTI Vision
+    Benchmark Suite", CVPR 2012.
+
+KITTI is released under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0
+Unported licence (CC BY-NC-SA 3.0): https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+These figures are an adaptation of that data: trajectories plotted from KITTI ground-truth poses
+and from this estimator's output, and downscaled, annotated frame thumbnails (inlier/outlier
+dots drawn on top) in the worst-frame gallery assets under `demo/assets/`. As an adaptation, the
+figures in this folder are themselves released under CC BY-NC-SA 3.0:
+
+  - Attribution: Geiger, Lenz, Urtasun, CVPR 2012 (above).
+  - NonCommercial: these figures may be shared and adapted for non-commercial purposes only.
+  - ShareAlike: any further adaptation of these figures must be released under the same licence.
+  - Changes made: downscaled and annotated (inlier dots) where noted; trajectories plotted from
+    KITTI poses and from this project's estimated poses; all other figures (NEES histograms,
+    ablation bars, runtime bars) are statistics computed from this project's own run outputs and
+    rendered as new charts, not modified KITTI imagery, but are still treated as CC BY-NC-SA 3.0
+    here for a single consistent licence across the folder.
+
+This project's own code (everything under `svo/`, `scripts/`, `tests/`, `tools/`) is MIT
+licensed (see the repository root `LICENSE`); that licence does NOT extend to this folder, since
+these figures are not original code, they are an adaptation of KITTI's own copyrighted data.
